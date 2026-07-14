@@ -1,0 +1,17 @@
+# This repo publishes ONLY the Claude Code methodology layer.
+# Application source, data, secrets and build artifacts are never committed.
+
+backend/
+web/
+docs/
+infra/
+
+*.env
+.env*
+.feature-scope
+
+node_modules/
+__pycache__/
+*.pyc
+*.sqlite
+.DS_Store
